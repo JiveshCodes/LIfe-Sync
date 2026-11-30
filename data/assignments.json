@@ -1,18 +1,18 @@
-[
-    {
-        "id": 1,
-        "subject": "CAP460",
-        "title": "CA 3 project life sync",
-        "due_date": "2026-11-30",
-        "status": "Pending",
-        "notes": ""
-    },
-    {
-        "id": 2,
-        "subject": "CAP 653",
-        "title": "CA3 research paper",
-        "due_date": "2026-11-30",
-        "status": "Pending",
-        "notes": "Train a model on data and do hyper parameter tuning and difference between both of them ."
-    }
+[
+    {
+        "id": 1,
+        "subject": "CAP460",
+        "title": "CA 3 project life sync",
+        "due_date": "2026-11-30",
+        "status": "Pending",
+        "notes": ""
+    },
+    {
+        "id": 2,
+        "subject": "CAP 653",
+        "title": "CA3 research paper",
+        "due_date": "2026-11-30",
+        "status": "Pending",
+        "notes": "Train a model on data and do hyper parameter tuning and difference between both of them ."
+    }
 ]

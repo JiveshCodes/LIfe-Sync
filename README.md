@@ -1,18 +1,18 @@
 # LifeSync – Personal Life Management System & Digital Journal
 
-**Release:** Version 1.0 (Initial Release)  
+**Release:** Version 1.2 (Interactive Desktop GUI & Full Form Inputs)  
 **Course:** CAP 460 – Basics of Python  
 **Author:** Jivesh Gupta (Reg. No: 12410255)  
 **Supervisor:** Mrs. Isha Bhatt, School of Computer Applications, Lovely Professional University  
 
 ---
 
-## 📌 Project Overview (v1.0)
+## 📌 Project Overview (v1.2)
 **LifeSync** is a unified personal life operating system, daily journal, and routine companion. It integrates personal reflection, spontaneous scratchpad notes, to-dos, academic timetables, and financial management into one local-first Python application.
 
 Available in four interfaces:
-1. **Interactive Web Application (Streamlit)** with glassmorphic cards, quick-capture bar, and mood trends.
-2. **Native Modern Desktop GUI (CustomTkinter)** (`gui.py`) with customizable themes (Dark/Light), sidebar navigation, and local window frames.
+1. **Interactive Web Application (Streamlit)** (`app.py`) with glassmorphic cards, quick-capture bar, and mood trends.
+2. **Native Modern Desktop GUI (CustomTkinter)** (`gui.py`) with customizable themes (Dark/Light), sidebar navigation, 8 interactive views with full input forms, and local window frames.
 3. **Interactive CLI Menu** (`main.py`) for standard console execution.
 4. **Google Colab Notebook** (`LifeSync_CAP460.ipynb`) for cloud evaluation.
 
