@@ -10,10 +10,11 @@
 ## 📌 Project Overview (v1.0)
 **LifeSync** is a unified personal life operating system, daily journal, and routine companion. It integrates personal reflection, spontaneous scratchpad notes, to-dos, academic timetables, and financial management into one local-first Python application.
 
-Available in three interfaces:
+Available in four interfaces:
 1. **Interactive Web Application (Streamlit)** with glassmorphic cards, quick-capture bar, and mood trends.
-2. **Interactive CLI Menu** (`main.py`) for standard console execution.
-3. **Google Colab Notebook** (`LifeSync_CAP460.ipynb`) for cloud evaluation.
+2. **Native Modern Desktop GUI (CustomTkinter)** (`gui.py`) with customizable themes (Dark/Light), sidebar navigation, and local window frames.
+3. **Interactive CLI Menu** (`main.py`) for standard console execution.
+4. **Google Colab Notebook** (`LifeSync_CAP460.ipynb`) for cloud evaluation.
 
 ---
 
@@ -106,10 +107,16 @@ LifeSync/
 ### Option 1: Modern Web UI / UX (Streamlit)
 Launch the interactive web dashboard with real-time analytics, visual cards, and charts:
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
-### Option 2: Google Colab / Jupyter Notebook (.ipynb)
+### Option 2: Native Desktop GUI (CustomTkinter)
+Launch the dark/light desktop application window:
+```bash
+python gui.py
+```
+
+### Option 3: Google Colab / Jupyter Notebook (.ipynb)
 Open the standalone interactive notebook on Google Colab or VS Code:
 - Notebook file: `LifeSync_CAP460.ipynb`
 - Contains self-contained interactive CLI execution inside Colab cells.
